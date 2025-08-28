@@ -1,0 +1,50 @@
+[
+  {
+    "name": "Pappu Kumar",
+    "score": 10,
+    "total": 10,
+    "level": "hard",
+    "percentage": 100,
+    "timestamp": "2024-01-15T10:30:00.000Z"
+  },
+  {
+    "name": "Chintu Maharaj",
+    "score": 9,
+    "total": 10,
+    "level": "intermediate",
+    "percentage": 90,
+    "timestamp": "2024-01-14T15:20:00.000Z"
+  },
+  {
+    "name": "Hrishabh Gupta",
+    "score": 12,
+    "total": 14,
+    "level": "beginner",
+    "percentage": 85.71428571428571,
+    "timestamp": "2025-08-28T19:07:55.693Z"
+  },
+  {
+    "name": "Raunak Sharma",
+    "score": 12,
+    "total": 14,
+    "level": "beginner",
+    "percentage": 85.71428571428571,
+    "timestamp": "2025-08-28T19:08:00.570Z"
+  },
+  {
+    "name": "Bubbly Devi",
+    "score": 8,
+    "total": 10,
+    "level": "beginner",
+    "percentage": 80,
+    "timestamp": "2024-01-13T09:45:00.000Z"
+  },
+  {
+    "name": "Golu Bhai",
+    "score": 7,
+    "total": 10,
+    "level": "hard",
+    "percentage": 70,
+    "timestamp": "2024-01-12T14:10:00.000Z"
+  }
+]

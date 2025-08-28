@@ -1,0 +1,88 @@
+[
+  {
+    "id": 1756408068695,
+    "level": "beginner",
+    "answers": [
+      {
+        "questionId": 8,
+        "selectedAnswer": 1,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 2,
+        "selectedAnswer": 3,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 15,
+        "selectedAnswer": 2,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 14,
+        "selectedAnswer": 2,
+        "customAnswer": "",
+        "isCorrect": false
+      },
+      {
+        "questionId": 12,
+        "selectedAnswer": 3,
+        "customAnswer": "",
+        "isCorrect": false
+      },
+      {
+        "questionId": 16,
+        "selectedAnswer": 2,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 1,
+        "selectedAnswer": 1,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 3,
+        "selectedAnswer": 1,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 9,
+        "selectedAnswer": 0,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 17,
+        "selectedAnswer": 3,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 11,
+        "selectedAnswer": 3,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 13,
+        "selectedAnswer": 1,
+        "customAnswer": "",
+        "isCorrect": true
+      },
+      {
+        "questionId": 10,
+        "selectedAnswer": 0,
+        "customAnswer": "",
+        "isCorrect": true
+      }
+    ],
+    "score": 11,
+    "timestamp": "2025-08-28T19:07:48.679Z"
+  }
+]

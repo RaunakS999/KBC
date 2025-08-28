@@ -1,0 +1,484 @@
+[
+  {
+    "id": 1,
+    "question": "Kapil Sharma का favourite dialogue कौन सा है?",
+    "options": [
+      "Thank you so much!",
+      "Babaji ka thullu!",
+      "Main hoon na!",
+      "Kya baat hai!"
+    ],
+    "correct": 1,
+    "level": "beginner",
+    "funnyRemark": "Areh yaar! Babaji ka thullu तो famous dialogue है! YouTube par viral हो गया था! 😂"
+  },
+  {
+    "id": 2,
+    "question": "Comedy Nights with Kapil में सबसे funny character कौन था?",
+    "options": [
+      "Gutthi",
+      "Palak",
+      "Dadi",
+      "सभी equally funny"
+    ],
+    "correct": 3,
+    "level": "beginner",
+    "funnyRemark": "Bilkul sahi! सब अपने-अपने style में mast थे! हर character का अपना charm था! 🎭"
+  },
+  {
+    "id": 3,
+    "question": "Kapil Show में audience हमेशा क्यों हंसती है?",
+    "options": [
+      "Paisa मिलता है",
+      "Comedy genuinely अच्छी है",
+      "Clapping machine है",
+      "डर से"
+    ],
+    "correct": 1,
+    "level": "beginner",
+    "funnyRemark": "Haha! Comedy toh sach में बेहतरीन होती है! Natural laughter ही real entertainment है! 🤣"
+  },
+  {
+    "id": 4,
+    "question": "Kapil Sharma कितनी बार weight lose करने की कोशिश कर चुका है?",
+    "options": [
+      "Never",
+      "2-3 बार",
+      "हर महीने",
+      "Bas kal से start karunga"
+    ],
+    "correct": 3,
+    "level": "intermediate",
+    "funnyRemark": "Areh bhai! हम सब का यही हाल है - 'Kal से diet' but kal kabhi aata hi nahi! 😅"
+  },
+  {
+    "id": 5,
+    "question": "The Kapil Sharma Show में कौन सी celebrity ने सबसे ज्यादा fun किया?",
+    "options": [
+      "Shah Rukh Khan",
+      "Akshay Kumar",
+      "All are equal",
+      "मैंने नहीं देखा"
+    ],
+    "correct": 2,
+    "level": "intermediate",
+    "funnyRemark": "Exactly! सब अपने तरीके से entertainment करते हैं! Variety ही तो show का मज़ा है! 🌟"
+  },
+  {
+    "id": 6,
+    "question": "Kapil Sharma की success का real secret क्या है?",
+    "options": [
+      "Pure talent",
+      "Hard work + luck",
+      "Audience की love",
+      "सब कुछ combined"
+    ],
+    "correct": 3,
+    "level": "hard",
+    "funnyRemark": "Wah! Bilkul सही analysis! Success में सब चीज़ें matter करती हैं - talent, mehnat, time, और audience का प्यार! 👏"
+  },
+  {
+    "id": 7,
+    "question": "अगर Kapil Sharma politician बन जाए तो पहले क्या करेगा?",
+    "options": [
+      "Comedy mandatory करेगा",
+      "Tax पर jokes बनाएगा",
+      "Parliament में laughter show",
+      "सब options सही हैं"
+    ],
+    "correct": 3,
+    "level": "hard",
+    "funnyRemark": "Hahaha! Imagine करो - Parliament में भी 'The Kapil Sharma Show'! Politics में भी comedy की जरूरत है! 🏛️😂"
+  },
+  {
+    "id": 8,
+    "question": "Film Phool Aur Kaante में पत्तियाँ कहाँ गईं?",
+    "options": [
+      "अजय देवगन ने खा ली",
+      "उड़ गईं",
+      "बैकग्राउंड में थीं",
+      "कपिल ने बेच दी"
+    ],
+    "correct": 1,
+    "level": "beginner",
+    "funnyRemark": "लगता है बागवानी Kapil Sharma संभाल रहे थे!"
+  },
+  {
+    "id": 9,
+    "question": "अगर चाय ठंडी हो जाए तो उसे क्या कहते हैं?",
+    "options": [
+      "आइस टी",
+      "पानी में टी पत्ती",
+      "फ्रीजर का हादसा",
+      "ड्रामा"
+    ],
+    "correct": 0,
+    "level": "beginner",
+    "funnyRemark": "अरे भाई! ठंडी चाय = ठंडा रिश्ता!"
+  },
+  {
+    "id": 10,
+    "question": "Baccha Yadav IPL टीम का मालिक बने तो टीम का नाम?",
+    "options": [
+      "हगिंग सुपरकिंग्स",
+      "मोहल्ला मस्ती XI",
+      "पप्पू पैट्रियट्स",
+      "हँसी टाइगर्स"
+    ],
+    "correct": 0,
+    "level": "beginner",
+    "funnyRemark": "Baccha Yadav बोलेगा: 'हमारी टीम hug से ही जीतेगी!'"
+  },
+  {
+    "id": 11,
+    "question": "शादी में सबसे ज़्यादा खाने वाला कौन?",
+    "options": [
+      "मामा",
+      "वेटर",
+      "बैंड वाला",
+      "फ़ोटोग्राफर"
+    ],
+    "correct": 3,
+    "level": "beginner",
+    "funnyRemark": "फ़ोटोग्राफर फोटो कम और पकौड़े ज़्यादा खा जाता है!"
+  },
+  {
+    "id": 12,
+    "question": "Dr. Gulati का असली इलाज क्या है?",
+    "options": [
+      "हँसी",
+      "ठंडा पानी",
+      "TRP",
+      "चप्पल"
+    ],
+    "correct": 0,
+    "level": "beginner",
+    "funnyRemark": "Dr. Gulati prescribe करता है: दिन में 3 बार हँसी!"
+  },
+  {
+    "id": 13,
+    "question": "जब कोई कहे 'बड़ा काम है', असली मतलब?",
+    "options": [
+      "बिजली का बिल",
+      "बर्तन धोना",
+      "बाई की छुट्टी",
+      "सास का बुलावा"
+    ],
+    "correct": 1,
+    "level": "beginner",
+    "funnyRemark": "बड़ा काम = बड़ा दुख, यानी बर्तन धोना!"
+  },
+  {
+    "id": 14,
+    "question": "Aloo Paratha खाने के बाद इंसान सबसे पहले क्या करता है?",
+    "options": [
+      "डकार",
+      "नींद",
+      "बटन खोलना",
+      "सब सही है"
+    ],
+    "correct": 1,
+    "level": "beginner",
+    "funnyRemark": "पराठा खाओ और सीधा खर्राटे मारो!"
+  },
+  {
+    "id": 15,
+    "question": "बच्चा होमवर्क क्यों नहीं करता?",
+    "options": [
+      "कार्टून चैनल",
+      "मोबाइल गेम्स",
+      "खुद बच्चा",
+      "पड़ोसी का Wi-Fi"
+    ],
+    "correct": 2,
+    "level": "beginner",
+    "funnyRemark": "होमवर्क करने से बच्चे की इज्जत चली जाती है!"
+  },
+  {
+    "id": 16,
+    "question": "पत्नी का सबसे बड़ा हथियार क्या है?",
+    "options": [
+      "बेलन",
+      "चुप्पी",
+      "ताना",
+      "पड़ोसी की मिसाल"
+    ],
+    "correct": 2,
+    "level": "beginner",
+    "funnyRemark": "बेलन चोट पहुँचाता है, ताना आत्मा तक!"
+  },
+  {
+    "id": 17,
+    "question": "Rajesh Arora date पर जाए तो क्या ले जाएगा?",
+    "options": [
+      "गुलाब",
+      "चाय की केतली",
+      "सेल्फी स्टिक",
+      "पापा का कार्ड"
+    ],
+    "correct": 3,
+    "level": "beginner",
+    "funnyRemark": "Rajesh Arora बोले: 'आरा आरा, पापा का कार्ड आरा!'"
+  },
+  {
+    "id": 18,
+    "question": "Kapil Sharma की शादी में सबसे पहले कौन हँसा?",
+    "options": [
+      "गिन्नी",
+      "बैंड वाला",
+      "शर्मा जी की बिजली",
+      "EMI वाला बैंक"
+    ],
+    "correct": 1,
+    "level": "intermediate",
+    "funnyRemark": "बैंड वाला हँसा क्योंकि EMI तो उसकी भी चल रही थी!"
+  },
+  {
+    "id": 19,
+    "question": "अगर मोबाइल की बैटरी खत्म हो जाए तो इंसान क्या करता है?",
+    "options": [
+      "चार्जर ढूँढता है",
+      "भगवान को याद करता है",
+      "नेटवर्क को दोष देता है",
+      "सेल्फी बंद करता है"
+    ],
+    "correct": 0,
+    "level": "intermediate",
+    "funnyRemark": "बैटरी खत्म = इंसान का संस्कार खत्म!"
+  },
+  {
+    "id": 20,
+    "question": "Dr. Gulati ऑपरेशन करे तो सबसे पहले क्या गायब होगा?",
+    "options": [
+      "मरीज़ की नब्ज",
+      "डॉक्टर की कैंची",
+      "नर्स",
+      "शो की TRP"
+    ],
+    "correct": 0,
+    "level": "intermediate",
+    "funnyRemark": "Dr. Gulati = इलाज कम, कॉमेडी ज़्यादा!"
+  },
+  {
+    "id": 21,
+    "question": "Baccha Yadav को 100 करोड़ मिले तो वो क्या खरीदेगा?",
+    "options": [
+      "पकोड़े की दुकान",
+      "IPL टीम",
+      "गली का पार्क",
+      "EMI कलेक्टर"
+    ],
+    "correct": 0,
+    "level": "intermediate",
+    "funnyRemark": "100 करोड़ में भी Baccha बोलेगा – 'पकोड़ा है best investment!'"
+  },
+  {
+    "id": 22,
+    "question": "पड़ोसी शादी में ना बुलाएँ तो इंसान क्या करता है?",
+    "options": [
+      "गपशप",
+      "लाइट काट देता है",
+      "खिड़की से झाँकता है",
+      "मिठाई छुपा लेता है"
+    ],
+    "correct": 0,
+    "level": "intermediate",
+    "funnyRemark": "बुलाओ या ना बुलाओ, गपशप तो free है!"
+  },
+  {
+    "id": 23,
+    "question": "Rajesh Arora का सबसे बड़ा सपना?",
+    "options": [
+      "सबको 'आरा आरा' बुलाना",
+      "Miss India से शादी",
+      "सेल्फी म्यूज़ियम खोलना",
+      "कपिल की कुर्सी"
+    ],
+    "correct": 0,
+    "level": "intermediate",
+    "funnyRemark": "Rajesh Arora = 'आरा आरा national language!'"
+  },
+  {
+    "id": 24,
+    "question": "अगर पत्नी कहे 'तुम बदल गए हो', पति को क्या करना चाहिए?",
+    "options": [
+      "तुरंत मोबाइल बंद करे",
+      "नए कपड़े खरीदे",
+      "पड़ोसी को दोष दे",
+      "सोफे पर सो जाए"
+    ],
+    "correct": 0,
+    "level": "intermediate",
+    "funnyRemark": "Mobile बंद करो, वरना ज़िंदगी बंद हो जाएगी!"
+  },
+  {
+    "id": 25,
+    "question": "स्कूल में बच्चे कब concentrate करते हैं?",
+    "options": [
+      "टिफिन टाइम",
+      "पेन गिरने पर",
+      "टीचर सोने पर",
+      "छुट्टी होने पर"
+    ],
+    "correct": 0,
+    "level": "intermediate",
+    "funnyRemark": "Concentration = सिर्फ टिफिन पर!"
+  },
+  {
+    "id": 26,
+    "question": "Auto वाले को कहो 'जल्दी चलाना', तो?",
+    "options": [
+      "और धीरे चलेगा",
+      "मीटर तेज़",
+      "रास्ता लंबा",
+      "auto उड़ जाएगा"
+    ],
+    "correct": 0,
+    "level": "intermediate",
+    "funnyRemark": "Auto वाले = उल्टा logic!"
+  },
+  {
+    "id": 27,
+    "question": "Kapil Sharma का सबसे बड़ा डर क्या है?",
+    "options": [
+      "Sunil Grover लौट आए",
+      "EMI",
+      "बिना audience",
+      "jokes खत्म"
+    ],
+    "correct": 0,
+    "level": "intermediate",
+    "funnyRemark": "Sunil Grover लौट आए = Kapil की नींद उड़ जाए!"
+  },
+  {
+    "id": 28,
+    "question": "अगर बर्तन खुद-ब-खुद धोने लगें तो?",
+    "options": [
+      "बाई strike",
+      "पति शादी करेगा",
+      "बिल दोगुना",
+      "सपना नया शो बनाएगी"
+    ],
+    "correct": 0,
+    "level": "hard",
+    "funnyRemark": "बर्तन खुद धुलें = science fiction + comedy!"
+  },
+  {
+    "id": 29,
+    "question": "Dr. Gulati का X-Ray machine क्या दिखाता है?",
+    "options": [
+      "हड्डी",
+      "लड्डू",
+      "EMI",
+      "पुराने jokes"
+    ],
+    "correct": 1,
+    "level": "hard",
+    "funnyRemark": "X-Ray machine = मिठाई scanner!"
+  },
+  {
+    "id": 30,
+    "question": "अगर Rajesh Arora PM बने तो पहला काम?",
+    "options": [
+      "Miss India से मीटिंग",
+      "हर जगह सेल्फी पॉइंट",
+      "EMI माफ़",
+      "Baccha Home Minister"
+    ],
+    "correct": 0,
+    "level": "hard",
+    "funnyRemark": "आरा आरा इंडिया, selfie इंडिया!"
+  },
+  {
+    "id": 31,
+    "question": "पत्नी बोले 'मम्मी सही कह रही थीं', तो?",
+    "options": [
+      "युद्ध शुरू",
+      "घर बदलना",
+      "बेलन free",
+      "पति mute"
+    ],
+    "correct": 0,
+    "level": "hard",
+    "funnyRemark": "ये सुनकर पति automatic mute हो जाता है!"
+  },
+  {
+    "id": 32,
+    "question": "स्कूल में सबसे इंटेलिजेंट बच्चा?",
+    "options": [
+      "जो टिफिन share करे",
+      "छुट्टी announce करे",
+      "proxy attendance",
+      "chalk खा ले"
+    ],
+    "correct": 0,
+    "level": "hard",
+    "funnyRemark": "इंटेलिजेंस = टिफिन शेयरिंग पावर!"
+  },
+  {
+    "id": 33,
+    "question": "अगर बिजली कभी ना जाए तो?",
+    "options": [
+      "Inverter company दिवालिया",
+      "मोमबत्ती बंद",
+      "Wi-Fi तेज़",
+      "शो बंद"
+    ],
+    "correct": 0,
+    "level": "hard",
+    "funnyRemark": "बिजली हमेशा रहे = Inverter वालों की बर्बादी!"
+  },
+  {
+    "id": 34,
+    "question": "Baccha Yadav डायरेक्टर बने तो फिल्म का नाम?",
+    "options": [
+      "पप्पू Returns",
+      "हँसी Unlimited",
+      "पड़ोसी Ki Dulhan",
+      "ठहाका Express"
+    ],
+    "correct": 1,
+    "level": "hard",
+    "funnyRemark": "Baccha Yadav = ठहाका factory!"
+  },
+  {
+    "id": 35,
+    "question": "Dr. Gulati patient से पहले किसे चेकअप करता है?",
+    "options": [
+      "खुद",
+      "नर्स",
+      "audience",
+      "TRP"
+    ],
+    "correct": 0,
+    "level": "hard",
+    "funnyRemark": "Doctor पहले खुद की नब्ज़ देखता है!"
+  },
+  {
+    "id": 36,
+    "question": "Kapil Sharma politics में जाए तो party का नाम?",
+    "options": [
+      "हँसी पार्टी",
+      "EMI Congress",
+      "ठहाका दल",
+      "Comedy Sena"
+    ],
+    "correct": 0,
+    "level": "hard",
+    "funnyRemark": "Comedy Sena = next government!"
+  },
+  {
+    "id": 37,
+    "question": "सबसे बड़ा जुगाड़ किसका है?",
+    "options": [
+      "auto wala",
+      "EMI वाला",
+      "पप्पू का बाप",
+      "show writer"
+    ],
+    "correct": 0,
+    "level": "hard",
+    "funnyRemark": "Auto wala = जुगाड़ का बादशाह!"
+  }
+
+]
